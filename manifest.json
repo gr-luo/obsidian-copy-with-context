@@ -1,0 +1,10 @@
+{
+	"id": "copy-with-context",
+	"name": "Copy With Context",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Automatically expands wikilinks and embeds when copying, so AI can understand the full context",
+	"author": "Edward Luo",
+	"authorUrl": "https://github.com/edwluo",
+	"isDesktopOnly": false
+}
